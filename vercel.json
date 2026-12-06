@@ -1,8 +1,8 @@
 {
   "redirects": [
     {
-      "source": "/((?!maintenance\\.html).*)",
-      "destination": "/maintenance.html",
+      "source": "/(.*)",
+      "destination": "https://studied-inclusive-observer-lows.trycloudflare.com/$1",
       "permanent": false
     }
   ]
