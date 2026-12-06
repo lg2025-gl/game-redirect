@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اللعبة قيد الصيانة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      width: 100%;
+      padding: 40px 25px;
+      background: rgba(30, 41, 59, 0.9);
+      border: 2px solid #f59e0b;
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+      animation: fadeIn 0.6s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .icon {
+      font-size: 5rem;
+      margin-bottom: 20px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    h1 {
+      color: #f59e0b;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      font-weight: 900;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+    .info-box {
+      background: rgba(245, 158, 11, 0.12);
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 25px;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+    .info-box p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #fbbf24;
+      font-weight: 700;
+    }
+    .info-box .sub {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      font-weight: 400;
+    }
+    .dot-animation::after {
+      content: '';
+      animation: dots 1.5s steps(3) infinite;
+    }
+    @keyframes dots {
+      0% { content: ''; }
+      33% { content: '.'; }
+      66% { content: '..'; }
+      100% { content: '...'; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">🛠️</div>
+    <h1>اللعبة قيد الصيانة</h1>
+    <p>عذراً، اللعبة متوقفة مؤقتاً لأعمال الصيانة والتحديث</p>
+    <p>سنعود قريباً بإذن الله<span class="dot-animation"></span></p>
+    <div class="info-box">
+      <p>📞 للتواصل مع الإدارة</p>
+      <p class="sub">نعتذر عن أي إزعاج، شكراً لصبركم</p>
+    </div>
+  </div>
+</body>
+</html>
