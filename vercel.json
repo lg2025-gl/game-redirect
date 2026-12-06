@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/((?!maintenance\\.html|offline\\.html).*)",
-      "destination": "/offline.html"
+      "destination": "https://well-plots-promotion-covers.trycloudflare.com/$1",
+      "permanent": false
     }
   ]
 }
