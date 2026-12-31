@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/((?!maintenance\\.html|offline\\.html).*)",
-      "destination": "/offline.html"
+      "destination": "https://ran-camcorder-committees-rogers.trycloudflare.com/$1",
+      "permanent": false
     }
   ]
 }
